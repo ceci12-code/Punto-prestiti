@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Punto Prestiti | Soluzioni di finanziamento</title>
+  <meta name="description" content="Punto Prestiti - informazioni e richiesta di valutazione per soluzioni di finanziamento.">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Arial,Helvetica,sans-serif;background:#f5f7fb;color:#182033;line-height:1.6}
+    header{background:#102a56;color:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center}
+    .logo{font-size:24px;font-weight:800}
+    nav a{color:#fff;text-decoration:none;margin-left:22px;font-size:14px}
+    .hero{background:linear-gradient(135deg,#102a56,#1d5aa6);color:#fff;padding:75px 7%;text-align:center}
+    .hero h1{font-size:42px;margin-bottom:15px}
+    .hero p{max-width:700px;margin:0 auto 28px;color:#e8eef8}
+    .btn{display:inline-block;background:#fff;color:#102a56;padding:13px 24px;border-radius:8px;text-decoration:none;font-weight:700}
+    section{padding:55px 7%;max-width:1150px;margin:auto}
+    .title{text-align:center;margin-bottom:30px}
+    .title h2{font-size:30px;color:#102a56}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:#fff;padding:25px;border-radius:12px;box-shadow:0 5px 20px rgba(0,0,0,.07)}
+    .card h3{color:#102a56;margin-bottom:10px}
+    .form-box{background:#fff;padding:30px;border-radius:14px;box-shadow:0 5px 25px rgba(0,0,0,.08);max-width:700px;margin:auto}
+    label{display:block;font-weight:700;margin:13px 0 6px}
+    input,select,textarea{width:100%;padding:12px;border:1px solid #ccd4e0;border-radius:7px;font-size:15px}
+    textarea{min-height:100px;resize:vertical}
+    button{margin-top:18px;width:100%;padding:14px;border:0;border-radius:8px;background:#102a56;color:#fff;font-size:16px;font-weight:700;cursor:pointer}
+    .note{font-size:12px;color:#667085;margin-top:12px}
+    footer{background:#101828;color:#d0d5dd;text-align:center;padding:30px 7%;font-size:13px}
+    footer a{color:#fff}
+    @media(max-width:750px){
+      nav{display:none}.hero h1{font-size:32px}.cards{grid-template-columns:1fr}
+      section{padding:42px 5%}
+    }
+  
+    .hero{position:relative;overflow:hidden}
+    .hero-content{position:relative;z-index:2;max-width:850px;margin:auto}
+    .bank-visual{width:100%;max-width:520px;margin:30px auto 0;display:block;filter:drop-shadow(0 12px 24px rgba(0,0,0,.18))}
+    .contact-section{padding-top:20px}
+    .contact-card{display:flex;flex-direction:column;align-items:center;text-align:center}
+    .contact-icon{font-size:48px;margin-bottom:12px}
+    .contact-card .btn{margin-top:12px}
+    .whatsapp-btn{background:#25D366;color:#fff}
+    .gmail-btn{background:#fff;color:#d93025;border:1px solid #d93025}
+    .trust{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;margin-top:25px;font-size:14px;color:#e8eef8}
+    .trust span{background:rgba(255,255,255,.1);padding:8px 13px;border-radius:20px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Punto Prestiti</div>
+  <nav>
+    <a href="#servizi">Servizi</a>
+    <a href="#richiesta">Richiesta</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Soluzioni di finanziamento</h1>
+      <p>
+        Informazioni e assistenza per valutare le possibili soluzioni di finanziamento
+        in base alle esigenze e al profilo del richiedente.
+      </p>
+      <a class="btn" href="#richiesta">Richiedi una valutazione</a>
+
+      <svg class="bank-visual" viewBox="0 0 700 300" role="img" aria-label="Illustrazione di un edificio finanziario">
+        <rect x="30" y="35" width="640" height="235" rx="18" fill="#ffffff" opacity=".97"/>
+        <polygon points="70,100 350,35 630,100" fill="#dfe8f5"/>
+        <rect x="85" y="100" width="530" height="24" rx="5" fill="#b9cbe3"/>
+        <g fill="#102a56">
+          <rect x="105" y="130" width="48" height="105" rx="5"/>
+          <rect x="190" y="130" width="48" height="105" rx="5"/>
+          <rect x="275" y="130" width="48" height="105" rx="5"/>
+          <rect x="360" y="130" width="48" height="105" rx="5"/>
+          <rect x="445" y="130" width="48" height="105" rx="5"/>
+          <rect x="530" y="130" width="48" height="105" rx="5"/>
+        </g>
+        <rect x="55" y="235" width="590" height="18" rx="4" fill="#8ea8c7"/>
+        <circle cx="350" cy="75" r="24" fill="#1d5aa6"/>
+        <text x="350" y="84" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">P</text>
+      </svg>
+
+      <div class="trust">
+        <span>🔒 Riservatezza</span>
+        <span>📋 Valutazione personalizzata</span>
+        <span>💬 Assistenza</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="servizi">
+    <div class="title">
+      <h2>I nostri servizi</h2>
+      <p>Un percorso semplice e trasparente per presentare la tua richiesta.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>Valutazione</h3>
+        <p>Raccogliamo le informazioni necessarie per una prima valutazione della richiesta.</p>
+      </div>
+      <div class="card">
+        <h3>Assistenza</h3>
+        <p>Ti aiutiamo a comprendere le condizioni e la documentazione eventualmente richiesta.</p>
+      </div>
+      <div class="card">
+        <h3>Trasparenza</h3>
+        <p>Nessuna promessa di approvazione automatica: ogni eventuale finanziamento è soggetto a valutazione.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="richiesta">
+    <div class="title">
+      <h2>Richiedi una valutazione</h2>
+      <p>Compila il modulo. La richiesta è informativa e non costituisce approvazione del finanziamento.</p>
+    </div>
+
+    <div class="form-box">
+      <form onsubmit="inviaRichiesta(event)">
+        <label for="nome">Nome e cognome</label>
+        <input id="nome" name="nome" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="telefono">Telefono</label>
+        <input id="telefono" name="telefono" type="tel">
+
+        <label for="importo">Importo indicativo richiesto</label>
+        <select id="importo" name="importo">
+          <option>Seleziona</option>
+          <option>Fino a €5.000</option>
+          <option>€5.001 - €15.000</option>
+          <option>€15.001 - €30.000</option>
+          <option>Oltre €30.000</option>
+        </select>
+
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" placeholder="Descrivi brevemente la tua esigenza..."></textarea>
+
+        <button type="submit">Invia richiesta</button>
+        <p class="note">Non inserire password, codici OTP, PIN o dati della carta bancaria nel modulo.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+
+  <section id="contatti" class="contact-section">
+    <div class="title">
+      <h2>Parla con noi</h2>
+      <p>Scegli il canale che preferisci per ricevere informazioni.</p>
+    </div>
+    <div class="cards">
+      <div class="card contact-card">
+        <div class="contact-icon">💬</div>
+        <h3>WhatsApp</h3>
+        <p>Hai bisogno di informazioni? <strong>Clicca qui e vieni su WhatsApp.</strong></p>
+        <a class="btn whatsapp-btn" href="https://wa.me/37120526927" target="_blank" rel="noopener">
+          💚 CLICCA QUI — WHATSAPP
+        </a>
+      </div>
+      <div class="card contact-card">
+        <div class="contact-icon">📧</div>
+        <h3>Gmail / E-mail</h3>
+        <p>Preferisci l'e-mail? <strong>Clicca qui per inviarci un messaggio.</strong></p>
+        <a class="btn gmail-btn" href="mailto:finanzaprestiti838@gmail.com">
+          ✉️ CLICCA QUI — GMAIL
+        </a>
+      </div>
+    </div>
+  </section>
+
+<footer>
+  <p><strong>Punto Prestiti</strong></p>
+  <p>Servizio informativo e di assistenza per richieste di finanziamento.</p>
+  <p>Email: <a href="mailto:finanzaprestiti838@gmail.com">finanzaprestiti838@gmail.com</a><br>WhatsApp: <a href="https://wa.me/37120526927" target="_blank" rel="noopener">+371 20526927</a></p>
+  <p style="margin-top:12px">© 2026 Punto Prestiti — Tutti i diritti riservati.</p>
+</footer>
+
+<script>
+function inviaRichiesta(event){
+  event.preventDefault();
+  alert("Grazie. La richiesta è stata compilata. Collega questo modulo a un sistema di ricezione prima di pubblicare il sito.");
+}
+</script>
+
+</body>
+</html>
